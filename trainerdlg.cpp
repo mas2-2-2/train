@@ -376,3 +376,9 @@ void trainerDlg::procSpecialEvent(int state)
 	if (name == "seOverWeightARG") { ev.overWeightARG = tarState; }
 	if (name == "seUnderWeightARG") { ev.underWeightARG = tarState; }
 }
+
+void trainerDlg::on_pushButton_clicked()
+{
+
+}
+

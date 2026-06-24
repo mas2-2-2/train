@@ -1,0 +1,64 @@
+# Qt и C++ файлы
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+
+# Qt специфичные файлы
+*.pro.user
+*.pro.user.*
+*.creator.user
+*.creator.user.*
+*.stash
+*.files
+*.includes
+*.config
+
+# Временные файлы
+*.tmp
+*.temp
+*.log
+*.swp
+*.swo
+
+# Папки сборки
+build/
+debug/
+release/
+*-build-*
+*_build/
+
+# Qt Creator
+.qtc_clangd/
+.qtc_clangd/
+.qtc_clangd/
+
+# CMake
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+
+# Сгенерированные файлы
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+rcc_*.cpp
+*.moc
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Системные файлы
+.DS_Store
+Thumbs.db

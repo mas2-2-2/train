@@ -60,6 +60,7 @@ class trainerDlg : public QMainWindow
         void openIMSSform();
 		void openTransDlg();
 		void openAboutAppDlg();
+        void on_pushButton_clicked();
 };
 
 #endif // TRAINERDLG_H

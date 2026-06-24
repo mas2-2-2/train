@@ -288,6 +288,7 @@ public:
     QCheckBox *discSig209;
     QCheckBox *discSig216;
     QCheckBox *discSig217;
+    QPushButton *pushButton;
     QWidget *tab;
     QCheckBox *discSig324;
     QFrame *line_29;
@@ -339,7 +340,7 @@ public:
         dropModelButton->setGeometry(QRect(1700, 10, 181, 51));
         RMSignalsTab = new QTabWidget(centralWidget);
         RMSignalsTab->setObjectName(QString::fromUtf8("RMSignalsTab"));
-        RMSignalsTab->setGeometry(QRect(10, 90, 1871, 821));
+        RMSignalsTab->setGeometry(QRect(10, 100, 1871, 821));
         bridgeTab = new QWidget();
         bridgeTab->setObjectName(QString::fromUtf8("bridgeTab"));
         bridgePosEncA = new QLabel(bridgeTab);
@@ -1353,6 +1354,9 @@ public:
         discSig217->setObjectName(QString::fromUtf8("discSig217"));
         discSig217->setGeometry(QRect(400, 400, 481, 21));
         discSig217->setTristate(false);
+        pushButton = new QPushButton(LDMMMTab);
+        pushButton->setObjectName(QString::fromUtf8("pushButton"));
+        pushButton->setGeometry(QRect(70, 70, 93, 33));
         RMSignalsTab->addTab(LDMMMTab, QString());
         tab = new QWidget();
         tab->setObjectName(QString::fromUtf8("tab"));
@@ -1481,7 +1485,7 @@ public:
 
         retranslateUi(trainerDlg);
 
-        RMSignalsTab->setCurrentIndex(8);
+        RMSignalsTab->setCurrentIndex(7);
 
 
         QMetaObject::connectSlotsByName(trainerDlg);
@@ -1706,6 +1710,7 @@ public:
         discSig209->setText(QCoreApplication::translate("trainerDlg", "\320\220\320\262\321\202\320\276\320\274\320\260\321\202\320\270\321\207\320\265\321\201\320\272\320\270\320\271 \320\262\321\213\320\272\320\273\321\216\321\207\320\260\321\202\320\265\320\273\321\214 \320\262\321\201\321\202\321\200\320\276\320\265\320\275\320\275\320\276\320\263\320\276 \320\262 8\320\2341 \321\202\320\276\321\200\320\274\320\276\320\267\320\260 \320\262\320\272\320\273\321\216\321\207\320\265\320\275", nullptr));
         discSig216->setText(QCoreApplication::translate("trainerDlg", "\320\222\321\201\321\202\321\200\320\276\320\265\320\275\320\275\321\213\320\271 \320\262 8\320\2341 \321\202\320\276\321\200\320\274\320\276\320\267 \320\275\320\265 \321\200\320\260\321\201\321\202\320\276\321\200\320\274\320\276\320\266\320\265\320\275", nullptr));
         discSig217->setText(QCoreApplication::translate("trainerDlg", "\320\222\321\201\321\202\321\200\320\276\320\265\320\275\320\275\321\213\320\271 \320\262 8\320\2342 \321\202\320\276\321\200\320\274\320\276\320\267 \320\275\320\265 \321\200\320\260\321\201\321\202\320\276\321\200\320\274\320\276\320\266\320\265\320\275", nullptr));
+        pushButton->setText(QCoreApplication::translate("trainerDlg", "PushButton", nullptr));
         RMSignalsTab->setTabText(RMSignalsTab->indexOf(LDMMMTab), QCoreApplication::translate("trainerDlg", "\320\237\320\276\320\264\321\200\321\213\320\262", nullptr));
         discSig324->setText(QCoreApplication::translate("trainerDlg", "\320\241\320\270\320\263\320\275\320\260\320\273 \320\260\320\262\320\260\321\200\320\270\320\271\320\275\321\213\320\271 \321\201\321\202\320\276\320\277 \320\276\321\202 \320\237\320\224\320\243-\320\220", nullptr));
         discSig325->setText(QCoreApplication::translate("trainerDlg", "\320\241\320\270\320\263\320\275\320\260\320\273 \320\260\320\262\320\260\321\200\320\270\320\271\320\275\321\213\320\271 \321\201\321\202\320\276\320\277 \320\276\321\202 \320\237\320\237\320\243", nullptr));
